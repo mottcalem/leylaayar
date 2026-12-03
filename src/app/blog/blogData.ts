@@ -25,6 +25,92 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "bahcesehir-hamilelik-pilatesi",
+    title: "Bahçeşehir’de Hamilelik Pilatesi: İlk Seans Nasıl Planlanır?",
+    excerpt: "Bahçeşehir’de hamilelik pilatesine başlamadan önce hekim görüşü, ilk değerlendirme ve seans hazırlığı hakkında bilmeniz gerekenler.",
+    category: "Pilates",
+    tags: ["hamilelik pilatesi", "gebelikte egzersiz", "Bahçeşehir"],
+    readingTime: 2,
+    publishedAt: "2026-12-01",
+    author: "Leyla Ayar Bilgilendirme",
+    metaDescription: "Bahçeşehir’de hamilelik pilatesi için ilk görüşmede neler konuşulur? Hekim görüşü, kişiye özel seans planı ve Sofa Evleri’nde randevu bilgileri.",
+    keywords: ["bahçeşehir hamilelik pilatesi", "bahçeşehir gebelik pilatesi"],
+    featured: true,
+    coverColor: "#153c33",
+    coverImage: "/blog-hamilelik-pilatesi.jpg",
+    sections: [
+      {
+        id: "baslamadan-once",
+        heading: "Hamilelik pilatesine başlamadan önce",
+        level: 2,
+        content: [
+          "Hamilelik pilatesi için ilk görüşmeden önce gebeliğinizi takip eden hekimin egzersiz konusundaki görüşünü alın. Hekiminizin belirttiği bir kısıtlama veya özellikle dikkat etmenizi istediği bir konu varsa bunu randevuda fizyoterapistinizle paylaşın.",
+          "İlk görüşmede gebelik haftanız, daha önce yaptığınız egzersizler ve günlük yaşamda hangi hareketlerde zorlandığınız konuşulur. İlk kez pilates yapacaksanız bunu belirtmeniz, seansın başlangıç düzeyini planlamaya yardımcı olur."
+        ]
+      },
+      {
+        id: "seans-plani",
+        heading: "Seansın içeriği nasıl belirlenir?",
+        level: 2,
+        content: [
+          "Fizyoterapist, hekim görüşünü ve bireysel değerlendirmeyi dikkate alarak seansı planlar. Hareketlerin başlangıç pozisyonu, destek kullanımı ve seansın temposu size göre uyarlanır. Sonraki görüşmelerde günlük hareketlerinizdeki değişiklikler ve egzersiz sırasındaki deneyiminiz üzerinden plan yeniden ele alınabilir.",
+          "Kliniğin fizyoterapist eşliğindeki yaklaşımını [klinik pilates yazımızda](/blog/bahcesehir-klinik-pilates-fizyoterapist-esliginde) inceleyebilirsiniz."
+        ]
+      },
+      {
+        id: "bahcesehir-randevu",
+        heading: "Bahçeşehir’de ilk görüşme için randevu",
+        level: 2,
+        content: [
+          "Leyla Ayar kliniği Bahçeşehir’de Avni Akyol Bulvarı üzerindeki Sofa Evleri’ndedir. Randevu alırken gebelik haftanızı ve ilk seansla ilgili sorularınızı paylaşabilirsiniz. [Adres ve iletişim bilgileri](/#iletisim) sayfanın altındaki iletişim bölümünde yer alır."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "bahcesehir-boyun-agrisi-fizyoterapi",
+    title: "Bahçeşehir’de Boyun Ağrısı İçin Fizyoterapi Değerlendirmesi",
+    excerpt: "Masa başında çalışırken, araç kullanırken veya günlük işlerde boyun ağrısı yaşıyorsanız ilk fizyoterapi görüşmesine nasıl hazırlanabileceğinizi öğrenin.",
+    category: "Fizyoterapi",
+    tags: ["boyun ağrısı", "fizyoterapi", "Bahçeşehir"],
+    readingTime: 2,
+    publishedAt: "2026-11-27",
+    author: "Leyla Ayar Bilgilendirme",
+    metaDescription: "Bahçeşehir’de boyun ağrısı için fizyoterapi değerlendirmesinde neler ele alınır? İlk randevuya hazırlık, hareket değerlendirmesi ve takip planı.",
+    keywords: ["bahçeşehir boyun ağrısı fizyoterapi", "bahçeşehir boyun ağrısı fizik tedavi"],
+    featured: true,
+    coverColor: "#153c33",
+    coverImage: "/blog-boyun-agrisi.jpg",
+    sections: [
+      {
+        id: "ilk-randevuya-hazirlik",
+        heading: "İlk randevuya hazırlanırken neleri not edebilirsiniz?",
+        level: 2,
+        content: [
+          "Boyun ağrısının ne zaman başladığını ve gün içinde hangi işlerde belirginleştiğini not edin. Bilgisayarda çalışmak, araç kullanırken başınızı çevirmek ve telefonla uzun süre konuşmak gibi günlük işlerden kendi deneyiminize uyan örnekleri seçin.",
+          "Varsa hekim raporlarınızı ve önceki tedavilerle ilgili bilgileri yanınızda getirin. Görüşme için bir hedef de düşünebilirsiniz. Örneğin araç kullanırken başınızı daha rahat çevirmek veya çalışma gününde hangi hareketlerde zorlandığınızı anlamak isteyebilirsiniz."
+        ]
+      },
+      {
+        id: "hareket-degerlendirmesi",
+        heading: "Boyun ve omuz hareketleri nasıl değerlendirilir?",
+        level: 2,
+        content: [
+          "Fizyoterapist önce şikâyetinizi ve günlük rutininizi dinler. Değerlendirmenin bir parçası olarak başınızı çevirdiğinizde, omuzlarınızı hareket ettirdiğinizde veya çalışma pozisyonunuzu gösterdiğinizde neler hissettiğinizi sorabilir. Rahatsızlığın ne zaman başladığını ve hareketle nasıl değiştiğini anlatmanız görüşmeye yön verir.",
+          "Değerlendirme sonunda hedefler, uygulanacak çalışmalar ve takibin nasıl yapılacağı konuşulur. [İlk fizyoterapi görüşmesi ve kişiye özel planlama](/blog/bahcesehir-fizyoterapist-kisiye-ozel-degerlendirme) hakkında ayrıntıları ilgili yazımızda bulabilirsiniz."
+        ]
+      },
+      {
+        id: "bahcesehir-randevu",
+        heading: "Bahçeşehir’de fizyoterapi randevusu",
+        level: 2,
+        content: [
+          "Leyla Ayar kliniği Bahçeşehir’de, Sofa Evleri B5 Blok’tadır. İlk görüşmenin içeriği ve uygun saatler hakkında bilgi almak için [iletişim bölümündeki](/#iletisim) telefon veya WhatsApp bağlantısını kullanabilirsiniz."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "bahcesehir-fizyoterapist-kisiye-ozel-degerlendirme",
     "title": "Bahçeşehir Fizyoterapist: Kişiye Özel Değerlendirme ve Hareket Planı",
     "excerpt": "Bahçeşehir’de fizyoterapist arayanlar için ilk görüşme, hareket değerlendirmesi ve kişiye özel planlama süreci.",
